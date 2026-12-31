@@ -63,7 +63,8 @@
         { "name": "in-toto",    "logo": "in-toto.svg",     "url": "https://in-toto.io",                 "summary": "Framework for securing software supply chain metadata and attestations.",    "tags": ["attestation", "ssdf"] },
         { "name": "Syft",       "logo": "syft.svg",        "url": "https://github.com/anchore/syft",    "summary": "SBOM generator for visibility into software composition.",                    "tags": ["sbom"] },
         { "name": "CycloneDX", "logo": "cyclonedx.svg",   "url": "https://cyclonedx.org",              "summary": "Machine-readable SBOM standard widely used in compliance programmes.",        "tags": ["sbom", "standard"] },
-        { "name": "SPDX",       "logo": "spdx.svg",        "url": "https://spdx.dev",                   "summary": "Open standard for software bill of materials and licence clarity.",           "tags": ["sbom", "licence"] }
+        { "name": "SPDX",       "logo": "spdx.svg",        "url": "https://spdx.dev",                   "summary": "Open standard for software bill of materials and licence clarity.",           "tags": ["sbom", "licence"] },
+        { "name": "Altworthy", "url": "https://altworthy.com/", "summary": "Compare alternatives to Big Tech apps by vendor, ownership and country using dated sources.", "tags": ["software", "ownership", "alternatives"] }
       ]
     },
     {
